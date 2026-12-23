@@ -9,7 +9,8 @@ transition, shooting stars, and a configurable timeline.
 ## Run
 
 ```powershell
-cd "D:\Coding\Python\My Projects\heart-in-a-eye"
+git clone https://github.com/sumit2009personal/heart-in-a-eye.git
+cd heart-in-a-eye
 python -m pip install -r requirements.txt
 python main.py
 ```
