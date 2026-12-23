@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heart-in-a-eye"
+version = "1.0.0"
+description = "A procedural ASCII eye-to-heart animation built with NumPy and Pygame."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pygame>=2.5",
+]
+
+[project.scripts]
+heart-in-a-eye = "heart_eye.main:main"
+
+[tool.setuptools.packages.find]
+include = ["heart_eye*"]
